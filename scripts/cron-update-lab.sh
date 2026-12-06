@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-set -e
+set -euo pipefail
 
 export PATH="/home/ps012/.nvm/versions/node/v20.20.1/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
 export HOME="/home/ps012"
@@ -9,14 +9,14 @@ cd "$DIR"
 
 echo "=== [$(date '+%Y-%m-%d %H:%M:%S')] Lab status update triggered ==="
 
-# 1. Fetch latest node data
+# 1. Fetch latest node data via key-based SSH
 npm run cluster:fetch
 
-# 2. Check if lab-status.json was modified
-if git status --porcelain | grep -q 'lab-status.json'; then
-  git add public/data/lab-status.json src/data/lab-status.json
+# 2. Commit and push only if lab-status.json changed
+if [[ -n "$(git status --porcelain -- public/data/lab-status.json src/data/lab-status.json)" ]]; then
+  git add -- public/data/lab-status.json src/data/lab-status.json
   TIMESTAMP=$(date '+%Y-%m-%d %H:%M')
-  git commit -m "chore: auto-update lab status [${TIMESTAMP}] [skip ci]"
+  git commit --only public/data/lab-status.json src/data/lab-status.json -m "chore: auto-update lab status [${TIMESTAMP}] [skip ci]"
   git push origin main
   echo "Successfully pushed updated lab status to GitHub."
 else

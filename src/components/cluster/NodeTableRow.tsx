@@ -13,9 +13,9 @@ function getUsageColor(percent: number) {
 }
 
 function getUsageTextColor(percent: number) {
-  if (percent >= 80) return 'text-rose-600 dark:text-rose-400';
-  if (percent >= 50) return 'text-amber-600 dark:text-amber-400';
-  return 'text-emerald-600 dark:text-emerald-400';
+  if (percent >= 80) return 'text-rose-700 dark:text-rose-400';
+  if (percent >= 50) return 'text-amber-800 dark:text-amber-400';
+  return 'text-emerald-700 dark:text-emerald-400';
 }
 
 export function NodeTableRow({ node }: Props) {
@@ -27,14 +27,14 @@ export function NodeTableRow({ node }: Props) {
   const cpuUsage = node.cpu?.usagePercent || 0;
   const isBusy = !isOffline && (maxGpuUsage >= 20 || cpuUsage >= 20);
 
-  let statusBadgeClass = 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20';
+  let statusBadgeClass = 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border-emerald-500/20';
   let statusText = isTh ? 'พร้อมใช้' : 'Idle';
 
   if (isOffline) {
-    statusBadgeClass = 'bg-rose-500/10 text-rose-600 dark:text-rose-400 border-rose-500/20';
+    statusBadgeClass = 'bg-rose-500/10 text-rose-700 dark:text-rose-400 border-rose-500/20';
     statusText = isTh ? 'ออฟไลน์' : 'Offline';
   } else if (isBusy) {
-    statusBadgeClass = 'bg-amber-500/10 text-amber-600 dark:text-amber-400 border-amber-500/20';
+    statusBadgeClass = 'bg-amber-500/10 text-amber-800 dark:text-amber-400 border-amber-500/20';
     statusText = isTh ? 'กำลังใช้งาน' : 'Busy';
   }
 

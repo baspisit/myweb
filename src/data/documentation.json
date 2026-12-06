@@ -1,1 +1,107 @@
-[{"id":"molecule-lab-guide","slug":"molecule-lab-guide","title":{"en":"Molecule Lab Guide","th":"คู่มือโมเลกุลแล็บ"},"summary":{"en":"Sample software documentation.","th":"ตัวอย่างเอกสารคู่มือซอฟต์แวร์"},"type":"software-manual","softwareIds":["molecule-lab"],"courseIds":[],"downloadIds":[],"status":"published","featured":true,"tags":["manual"]}]
+[
+  {
+    "id": "autoproteinbuilder-2-0-guide",
+    "slug": "autoproteinbuilder-2-0-guide",
+    "title": {
+      "en": "AutoProteinBuilder 2.0 User Guide",
+      "th": "คู่มือการใช้งาน AutoProteinBuilder 2.0"
+    },
+    "summary": {
+      "en": "Installation and workflow guide for preparing solvated monomer or multimer protein systems for NAMD on Linux x86-64 using the .deb package or portable archive, with VMD on PATH.",
+      "th": "คู่มือการติดตั้งและเตรียมระบบโปรตีนในตัวทำละลายสำหรับจำลองพลวัตเชิงโมเลกุลด้วย NAMD บน Linux x86-64 ทั้งแบบแพ็กเกจ .deb และไฟล์พกพา โดยต้องติดตั้ง VMD บน PATH"
+    },
+    "type": "software-manual",
+    "softwareIds": ["autoproteinbuilder-2-0"],
+    "courseIds": [],
+    "downloadIds": [],
+    "status": "published",
+    "featured": true,
+    "tags": ["linux", "molecular-dynamics", "namd", "vmd"]
+  },
+  {
+    "id": "autoagnpbuilder-1-1-guide",
+    "slug": "autoagnpbuilder-1-1-guide",
+    "title": {
+      "en": "AutoAgNPBuilder 1.1 User Guide",
+      "th": "คู่มือการใช้งาน AutoAgNPBuilder 1.1"
+    },
+    "summary": {
+      "en": "Setup and five-step workflow reference for building Ag147 nanoparticle models, applying ligand bond patches, conjugating, solvating, and exporting NAMD inputs using Python 3.10+, Tkinter, and VMD.",
+      "th": "คู่มือการติดตั้งและขั้นตอนการสร้างแบบจำลองอนุภาคนาโนเงิน Ag147 การเชื่อมต่อลิแกนด์ การเติมตัวทำละลาย และการสร้างไฟล์อินพุตสำหรับ NAMD ด้วย Python 3.10+, Tkinter และ VMD"
+    },
+    "type": "software-manual",
+    "softwareIds": ["autoagnpbuilder-1-1"],
+    "courseIds": [],
+    "downloadIds": [],
+    "status": "published",
+    "featured": true,
+    "tags": ["linux", "nanoparticle", "namd", "vmd"]
+  },
+  {
+    "id": "drug-molecule-explorer-guide",
+    "slug": "drug-molecule-explorer-guide",
+    "title": {
+      "en": "Drug Molecule Explorer Guide",
+      "th": "คู่มือการใช้งาน Drug Molecule Explorer"
+    },
+    "summary": {
+      "en": "Windows desktop reference for inspecting three-dimensional drug molecule structures and supporting molecular modeling coursework.",
+      "th": "คู่มือการใช้งานโปรแกรมบนระบบ Windows สำหรับสำรวจโครงสร้างสามมิติของโมเลกุลยาและสนับสนุนการเรียนการสอนด้านการจำลองระดับโมเลกุล"
+    },
+    "type": "software-manual",
+    "softwareIds": ["drug-molecule-explorer-windows"],
+    "courseIds": ["2302338"],
+    "downloadIds": [],
+    "status": "published",
+    "featured": false,
+    "tags": ["windows", "molecular-modeling", "drug-discovery"]
+  },
+  {
+    "id": "educational-chemistry-apps-guide",
+    "slug": "educational-chemistry-apps-guide",
+    "title": {
+      "en": "Educational Chemistry Apps Guide",
+      "th": "คู่มือการใช้งานแอปพลิเคชันการเรียนรู้เคมี"
+    },
+    "summary": {
+      "en": "Overview of Android and Windows classroom tools including Waste Track Explorer, ChemLearn VSEPR, ChemLearnLab Geometry, ChemLearnLab Crystal, Chem3D Tutor, GasDiffusion, Vapor Pressure, and FreezingPoint.",
+      "th": "ภาพรวมและแนวทางการติดตั้งเครื่องมือการเรียนรู้บน Android และ Windows ได้แก่ Waste Track Explorer, ChemLearn VSEPR, ChemLearnLab Geometry, ChemLearnLab Crystal, Chem3D Tutor, GasDiffusion, Vapor Pressure และ FreezingPoint"
+    },
+    "type": "course-guide",
+    "softwareIds": [
+      "waste-track-explorer-android",
+      "waste-track-explorer-windows",
+      "chemlearn-vsepr",
+      "chemlearnlab-geometry",
+      "chemlearnlab-crystal",
+      "chem3d-tutor-v0-1",
+      "gasdiffusion",
+      "vapor-pressure",
+      "freezingpoint"
+    ],
+    "courseIds": ["2302236", "2302237"],
+    "downloadIds": [],
+    "status": "published",
+    "featured": true,
+    "tags": ["education", "android", "windows", "classroom"]
+  },
+  {
+    "id": "physical-chemistry-course-guide",
+    "slug": "physical-chemistry-course-guide",
+    "title": {
+      "en": "Physical Chemistry Video & Material Guide",
+      "th": "คู่มือการเรียนวิดีโอบรรยายและเอกสารประกอบรายวิชา"
+    },
+    "summary": {
+      "en": "How to navigate chapter-indexed YouTube video lectures, downloadable lecture slides, and practice assessments across courses 2302236, 2302237, and 2302338.",
+      "th": "แนวทางการค้นหาวิดีโอบรรยายแบ่งตามบทเรียน สไลด์ประกอบการสอน และแบบฝึกหัดสำหรับรายวิชา 2302236, 2302237 และ 2302338"
+    },
+    "type": "course-guide",
+    "softwareIds": [],
+    "courseIds": ["2302236", "2302237", "2302338"],
+    "downloadIds": [],
+    "status": "published",
+    "featured": false,
+    "tags": ["courses", "lectures", "physical-chemistry"]
+  }
+]

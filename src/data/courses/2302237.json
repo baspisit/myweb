@@ -1,6 +1,6 @@
 {
   "courseCode": "2302237",
-  "courseTitle": "",
+  "courseTitle": "Course 2302237",
   "lectureCount": 54,
   "lectures": [
     {
@@ -75,7 +75,7 @@
     },
     {
       "chapter": "Electrochemistry-1",
-      "topic": "Equilibrium electrochemistry ",
+      "topic": "Equilibrium electrochemistry",
       "youtube": "https://youtu.be/QH1h52hLBVM"
     },
     {
@@ -90,7 +90,7 @@
     },
     {
       "chapter": "Electrochemistry-4",
-      "topic": "Determining standard reference potential ",
+      "topic": "Determining standard reference potential",
       "youtube": "https://youtu.be/G_b3gEcm0Zs"
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "chapter": "Electrochemistry-6",
-      "topic": "Applications: Determination of activity coefficient, equilibrium constant and thermodynamic functions ",
+      "topic": "Applications: Determination of activity coefficient, equilibrium constant and thermodynamic functions",
       "youtube": "https://youtu.be/4J74qa-M17o"
     },
     {

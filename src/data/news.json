@@ -1,1 +1,38 @@
-[{"id":"welcome","slug":"welcome","title":{"en":"Welcome to PS ChemLab","th":"ยินดีต้อนรับสู่ PS ChemLab"},"summary":{"en":"The portal project has begun.","th":"โครงการพอร์ทัลได้เริ่มต้นขึ้นแล้ว"},"category":"announcement","authorId":"pornthep-sompornpisut","publishedAt":"2026-08-02","status":"published","featured":true,"tags":["announcement"]}]
+[
+  {
+    "id": "welcome",
+    "slug": "welcome",
+    "title": {
+      "en": "PS ChemLab Digital Resource Portal Launched",
+      "th": "เปิดตัวพอร์ทัลทรัพยากรวิชาการ PS ChemLab"
+    },
+    "summary": {
+      "en": "The PS ChemLab portal brings together 151 chemistry video lectures across three courses, 12 academic and educational software packages, selected peer-reviewed publications, and live lab cluster monitoring.",
+      "th": "พอร์ทัล PS ChemLab รวบรวมวิดีโอบรรยายทางเคมีจำนวน 151 ตอนจาก 3 รายวิชา ซอฟต์แวร์เพื่อการศึกษาและวิจัย 12 รายการ ผลงานตีพิมพ์ทางวิชาการ และระบบติดตามสถานะคลัสเตอร์ห้องปฏิบัติการ"
+    },
+    "category": "announcement",
+    "authorId": "pornthep-sompornpisut",
+    "publishedAt": "2026-08-02",
+    "status": "published",
+    "featured": true,
+    "tags": ["announcement", "portal"]
+  },
+  {
+    "id": "autoproteinbuilder-2-0-release",
+    "slug": "autoproteinbuilder-2-0-release",
+    "title": {
+      "en": "AutoProteinBuilder 2.0 and AutoAgNPBuilder 1.1 Available for Linux",
+      "th": "เผยแพร่ AutoProteinBuilder 2.0 และ AutoAgNPBuilder 1.1 สำหรับ Linux"
+    },
+    "summary": {
+      "en": "Linux x86-64 Debian packages, portable archives, and verified SHA-256 checksums for AutoProteinBuilder 2.0 and AutoAgNPBuilder 1.1 are now published in the Software section for NAMD molecular dynamics preparation.",
+      "th": "พร้อมดาวน์โหลดแพ็กเกจ Debian, ไฟล์พกพาสำหรับ Linux x86-64 และค่าตรวจสอบ SHA-256 ของ AutoProteinBuilder 2.0 และ AutoAgNPBuilder 1.1 ในหมวดซอฟต์แวร์เพื่อเตรียมระบบจำลอง NAMD"
+    },
+    "category": "release",
+    "authorId": "pornthep-sompornpisut",
+    "publishedAt": "2026-09-10",
+    "status": "published",
+    "featured": true,
+    "tags": ["release", "software", "namd"]
+  }
+]

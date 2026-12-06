@@ -4,10 +4,48 @@
 @tailwind utilities;
 
 @layer base {
-  html { scroll-behavior: smooth; }
-  body { @apply m-0 min-w-80 bg-canvas font-sans text-ink antialiased; text-rendering: optimizeLegibility; }
-  h1, h2, h3 { @apply text-balance; }
-  p { @apply text-pretty; }
-  button, a { @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent; }
-  ::selection { @apply bg-accent/20 text-ink; }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    @apply m-0 min-w-80 bg-canvas font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3 {
+    @apply text-balance;
+  }
+  p {
+    @apply text-pretty;
+  }
+  button, a, summary {
+    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent;
+  }
+  ::selection {
+    @apply bg-accent/20 text-ink;
+  }
+  [lang='th'] body {
+    line-height: 1.75;
+    letter-spacing: 0;
+  }
+  [lang='th'] h1,
+  [lang='th'] h2,
+  [lang='th'] h3,
+  [lang='th'] h4 {
+    line-height: 1.4;
+    letter-spacing: 0;
+  }
+  [lang='th'] p,
+  [lang='th'] li,
+  [lang='th'] a,
+  [lang='th'] button,
+  [lang='th'] span {
+    letter-spacing: 0;
+  }
 }
