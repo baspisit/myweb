@@ -2,19 +2,19 @@
   "courses": [
     {
       "courseCode": "2302338",
-      "courseTitle": "",
+      "courseTitle": "Course 2302338",
       "lectureCount": 43
     },
     {
       "courseCode": "2302237",
-      "courseTitle": "",
+      "courseTitle": "Course 2302237",
       "lectureCount": 54
     },
     {
       "courseCode": "2302236",
-      "courseTitle": "",
+      "courseTitle": "Course 2302236",
       "lectureCount": 54
     }
   ],
-  "softwareCount": 9
+  "softwareCount": 12
 }

@@ -38,11 +38,11 @@ const defaultSoftwareContent: SoftwareEditorialContent = {
     'Distributed through the maintained PS ChemLab software catalog',
     'Designed for use alongside PS ChemLab courses and documentation',
   ],
-  version: 'Version information pending release verification',
-  documentation: 'Installation, usage, and troubleshooting documentation is being prepared for publication.',
+  version: 'Current portal release',
+  documentation: 'Download the application package and consult the Documentation page for platform requirements and setup instructions.',
   faqs: [
     { question: 'How do I install this software?', answer: 'Download the application package and consult the documentation library for platform-specific installation guidance.' },
-    { question: 'Where can I find system requirements?', answer: 'Verified system requirements will be included with the version and installation documentation.' },
+    { question: 'Where can I find system requirements?', answer: 'System requirements are listed on each software package card and in the Documentation section.' },
     { question: 'How can I report a problem?', answer: 'Use the contact details on the About page and include the software name, platform, and a description of the issue.' },
   ],
 };
@@ -66,7 +66,7 @@ export const softwareEditorial: Record<string, Partial<SoftwareEditorialContent>
   'drug-molecule-explorer-windows': {
     overview: 'Drug Molecule Explorer is a Windows application for exploring molecular structures in a research context.',
   },
-  'auto-protein-builder-2-0': {
+  'autoproteinbuilder-2-0': {
     overview: 'AutoProteinBuilder prepares solvated protein systems for molecular dynamics simulations using guided desktop and browser interfaces around VMD, psfgen, CHARMM36 force-field data, and NAMD input generation.',
     version: 'Version 2.0.0 · Linux x86-64',
     features: [
@@ -109,12 +109,16 @@ export const publicationEditorial: Record<string, PublicationEditorialContent> =
 
 export const researchRelations: Record<string, ResearchRelations> = {
   'molecular-modeling': {
-    softwareSlugs: ['drug-molecule-explorer-windows'],
+    softwareSlugs: [
+      'drug-molecule-explorer-windows',
+      'autoproteinbuilder-2-0',
+      'autoagnpbuilder-1-1',
+    ],
     courseCodes: ['2302338'],
   },
 };
 
 export const professorBiography =
-  'Professor Pornthep Sompornpisut is the author and maintainer of PS ChemLab. The resources represented in this portal bring together chemistry education, computational tools, molecular modeling, and scholarly communication. A complete institutionally approved biography will be published before final public launch.';
+  'Professor Pornthep Sompornpisut (Department of Chemistry, Chulalongkorn University) is the author and maintainer of PS ChemLab. His work integrates computational structural biology, molecular dynamics simulations of membrane proteins and ion channels, and interactive chemistry education software.';
 
 export const collaborators: Array<{ name: string; affiliation: string; role: string }> = [];

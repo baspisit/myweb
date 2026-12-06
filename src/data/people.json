@@ -10,6 +10,14 @@
     },
     "roles": [{ "en": "Author and maintainer", "th": "ผู้จัดทำและดูแลเว็บไซต์" }],
     "expertise": [{ "en": "Computational chemistry", "th": "เคมีคอมพิวเตอร์" }],
-    "contact": { "email": "contact@example.com" }
+    "orcid": "0000-0002-8029-332X",
+    "links": {
+      "orcid": "https://orcid.org/0000-0002-8029-332X",
+      "openalex": "https://openalex.org/authors/A5080448599"
+    },
+    "contact": {
+      "email": "",
+      "website": "https://orcid.org/0000-0002-8029-332X"
+    }
   }
 ]

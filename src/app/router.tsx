@@ -1,7 +1,8 @@
-import { lazy, Suspense, type ReactNode } from 'react';
-import { createBrowserRouter } from 'react-router-dom';
+import { lazy } from 'react';
+import { createBrowserRouter, type RouteObject } from 'react-router-dom';
 import { AppLayout } from '@/components/layout/AppLayout';
-import { LoadingState } from '@/components/ui/LoadingState';
+import { RouteErrorBoundary } from '@/app/ErrorBoundary';
+import { ROUTE_PATTERNS, ROUTES } from '@/app/routes';
 
 const HomePage = lazy(() => import('@/pages/home/HomePage'));
 const SoftwarePage = lazy(() => import('@/pages/software/SoftwarePage'));
@@ -19,27 +20,29 @@ const AboutPage = lazy(() => import('@/pages/about/AboutPage'));
 const LabPcsPage = lazy(() => import('@/pages/lab-pcs/LabPcsPage'));
 const NotFoundPage = lazy(() => import('@/pages/system/NotFoundPage'));
 
-const pending = (element: ReactNode) => <Suspense fallback={<LoadingState />}>{element}</Suspense>;
-
-export const router = createBrowserRouter([
+export const appRoutes: RouteObject[] = [
   {
+    path: ROUTES.home,
     element: <AppLayout />,
+    errorElement: <RouteErrorBoundary />,
     children: [
-      { index: true, element: pending(<HomePage />) },
-      { path: 'software', element: pending(<SoftwarePage />) },
-      { path: 'software/:slug', element: pending(<SoftwareDetailPage />) },
-      { path: 'courses', element: pending(<CoursesPage />) },
-      { path: 'courses/:slug', element: pending(<CourseDetailPage />) },
-      { path: 'videos', element: pending(<VideoLibraryPage />) },
-      { path: 'research', element: pending(<ResearchPage />) },
-      { path: 'publications', element: pending(<PublicationsPage />) },
-      { path: 'downloads', element: pending(<DownloadsPage />) },
-      { path: 'documentation', element: pending(<DocumentationPage />) },
-      { path: 'news', element: pending(<NewsPage />) },
-      { path: 'news/:slug', element: pending(<NewsDetailPage />) },
-      { path: 'about', element: pending(<AboutPage />) },
-      { path: 'lab-pcs', element: pending(<LabPcsPage />) },
-      { path: '*', element: pending(<NotFoundPage />) },
+      { index: true, element: <HomePage /> },
+      { path: ROUTES.software, element: <SoftwarePage /> },
+      { path: ROUTE_PATTERNS.softwareDetail, element: <SoftwareDetailPage /> },
+      { path: ROUTES.courses, element: <CoursesPage /> },
+      { path: ROUTE_PATTERNS.courseDetail, element: <CourseDetailPage /> },
+      { path: ROUTES.videos, element: <VideoLibraryPage /> },
+      { path: ROUTES.research, element: <ResearchPage /> },
+      { path: ROUTES.publications, element: <PublicationsPage /> },
+      { path: ROUTES.downloads, element: <DownloadsPage /> },
+      { path: ROUTES.documentation, element: <DocumentationPage /> },
+      { path: ROUTES.news, element: <NewsPage /> },
+      { path: ROUTE_PATTERNS.newsDetail, element: <NewsDetailPage /> },
+      { path: ROUTES.about, element: <AboutPage /> },
+      { path: ROUTES.labPcs, element: <LabPcsPage /> },
+      { path: '*', element: <NotFoundPage /> },
     ],
   },
-]);
+];
+
+export const router = createBrowserRouter(appRoutes);

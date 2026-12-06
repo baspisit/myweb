@@ -1,8 +1,26 @@
 {
   "name": "PS ChemLab",
   "short_name": "PS ChemLab",
+  "description": "Chemistry education, academic software, lectures, and computational chemistry research resources.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#12345b"
+  "theme_color": "#12345b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/images/branding/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/branding/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }

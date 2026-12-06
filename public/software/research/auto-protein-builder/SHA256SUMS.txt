@@ -1,0 +1,2 @@
+c2ba5a95512b31f6e36dc12558e46d6cced1bdbfbf56c3d7420cc34ed6ff9098  automd-protein-builder_2.0.0_amd64.deb
+9045f9a246075e8f79e682b7eca1f4df4f065a49498b8121466589a3efad6a37  automd-protein-builder_2.0.0_linux-x86_64.tar.gz

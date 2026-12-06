@@ -6,19 +6,19 @@ export const COURSE_SHEETS: readonly CourseSheetConfig[] = [
   {
     worksheet: '2302338',
     courseCode: '2302338',
-    courseTitle: '',
+    courseTitle: 'Course 2302338',
     headers: ['Chapter', 'Topic', 'VDO link'],
   },
   {
     worksheet: '2302237',
     courseCode: '2302237',
-    courseTitle: '',
+    courseTitle: 'Course 2302237',
     headers: ['Chapter', 'Topic', 'link'],
   },
   {
     worksheet: '2302236',
     courseCode: '2302236',
-    courseTitle: '',
+    courseTitle: 'Course 2302236',
     headers: ['Chapter', 'Topic', 'link'],
   },
 ] as const;
@@ -64,12 +64,12 @@ const parseCourse = (
     if (!chapter.trim() || !topic.trim() || !rawYoutube.trim()) {
       warnings.push(`${config.worksheet} row ${rowNumber}: incomplete lecture record was imported as stored.`);
     }
-    lectures.push({ chapter, topic, youtube: rawYoutube.trim() });
+    lectures.push({ chapter: chapter.trim(), topic: topic.trim(), youtube: rawYoutube.trim() });
   }
 
   return {
     courseCode: config.courseCode,
-    courseTitle: config.courseTitle,
+    courseTitle: config.courseTitle || `Course ${config.courseCode}`,
     lectureCount: lectures.length,
     lectures,
   };
@@ -97,7 +97,7 @@ const parseSoftware = (worksheet: Worksheet | undefined, warnings: string[]): So
       warnings.push(`Software row ${rowNumber}: incomplete software record was skipped.`);
       continue;
     }
-    software.push({ name, platform: inferPlatform(name), download: download.trim() });
+    software.push({ name: name.trim(), platform: inferPlatform(name), download: download.trim() });
   }
   return { software };
 };

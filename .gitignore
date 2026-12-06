@@ -9,5 +9,6 @@ coverage
 *.xlsx
 *.txt
 !robots.txt
+!public/**/SHA256SUMS.txt
 artifacts/
 *.log

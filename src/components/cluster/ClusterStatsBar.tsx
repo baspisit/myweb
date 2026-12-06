@@ -35,7 +35,7 @@ export function ClusterStatsBar({ summary }: Props) {
         ? `${summary.busyNodes} เครื่องกำลังประมวลผล`
         : `${summary.busyNodes} Nodes Active / Busy`,
       icon: CheckCircleIcon,
-      color: 'text-emerald-600 dark:text-emerald-400 bg-emerald-500/10',
+      color: 'text-emerald-700 dark:text-emerald-400 bg-emerald-500/10',
     },
     {
       id: 'gpus',
@@ -45,7 +45,7 @@ export function ClusterStatsBar({ summary }: Props) {
         ? `โหลดเฉลี่ย ${summary.avgGpuUsagePercent}%`
         : `Avg Utilization ${summary.avgGpuUsagePercent}%`,
       icon: BoltIcon,
-      color: 'text-amber-600 dark:text-amber-400 bg-amber-500/10',
+      color: 'text-amber-800 dark:text-amber-400 bg-amber-500/10',
     },
     {
       id: 'cpu',
@@ -53,7 +53,7 @@ export function ClusterStatsBar({ summary }: Props) {
       value: `${summary.avgCpuUsagePercent}%`,
       subValue: isTh ? 'ค่าเฉลี่ยทุกเครื่อง' : 'Across online nodes',
       icon: CpuChipIcon,
-      color: 'text-sky-600 dark:text-sky-400 bg-sky-500/10',
+      color: 'text-sky-700 dark:text-sky-400 bg-sky-500/10',
     },
     {
       id: 'status',
@@ -61,7 +61,7 @@ export function ClusterStatsBar({ summary }: Props) {
       value: summary.onlineNodes === summary.totalNodes ? '100%' : `${Math.round((summary.onlineNodes / (summary.totalNodes || 1)) * 100)}%`,
       subValue: isTh ? 'ความพร้อมใช้งานเครือข่าย' : 'Network Connectivity',
       icon: SignalIcon,
-      color: 'text-indigo-600 dark:text-indigo-400 bg-indigo-500/10',
+      color: 'text-indigo-700 dark:text-indigo-400 bg-indigo-500/10',
     },
   ];
 
@@ -77,7 +77,7 @@ export function ClusterStatsBar({ summary }: Props) {
             <div className="flex items-center justify-between">
               <span className="text-xs font-medium text-muted">{stat.label}</span>
               <span className={`grid size-8 place-items-center rounded-lg ${stat.color}`}>
-                <Icon className="size-4.5" aria-hidden="true" />
+                <Icon className="h-[18px] w-[18px]" aria-hidden="true" />
               </span>
             </div>
             <div className="mt-3">

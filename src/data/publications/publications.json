@@ -18,9 +18,11 @@
     "year": 2020,
     "featured": true,
     "recent": false,
-    "journal": "Carbohydrate research",
+    "journal": "Carbohydrate Research",
     "volume": "493",
-    "pages": "108026"
+    "pages": "108026",
+    "doi": "10.1016/j.carres.2020.108026",
+    "citationCount": 49
   },
   {
     "id": "structure-of-the-kcsa-channel-intracellular-gate-in-the-open-state",
@@ -41,10 +43,12 @@
     "year": 2001,
     "featured": true,
     "recent": false,
-    "journal": "Nature structural biology",
+    "journal": "Nature Structural Biology",
     "volume": "8",
     "issue": "10",
-    "pages": "883--887"
+    "pages": "883–887",
+    "doi": "10.1038/nsb1001-883",
+    "citationCount": 210
   },
   {
     "id": "open-channel-structure-of-mscl-and-the-gating-mechanism-of-mechanosensitive-channels",
@@ -74,7 +78,9 @@
     "journal": "Nature",
     "volume": "418",
     "issue": "6901",
-    "pages": "942--948"
+    "pages": "942–948",
+    "doi": "10.1038/nature00992",
+    "citationCount": 678
   },
   {
     "id": "molecular-mechanism-of-mg2-dependent-gating-in-cora",
@@ -98,10 +104,12 @@
     "year": 2014,
     "featured": true,
     "recent": false,
-    "journal": "Nature communications",
+    "journal": "Nature Communications",
     "volume": "5",
     "issue": "1",
-    "pages": "3590"
+    "pages": "3590",
+    "doi": "10.1038/ncomms4590",
+    "citationCount": 84
   },
   {
     "id": "insights-into-saquinavir-resistance-in-the-g48v-hiv-1-protease-quantum-calculations-and-molecula",
@@ -134,10 +142,12 @@
     "year": 2005,
     "featured": true,
     "recent": false,
-    "journal": "Biophysical journal",
+    "journal": "Biophysical Journal",
     "volume": "88",
     "issue": "2",
-    "pages": "867--879"
+    "pages": "867–879",
+    "doi": "10.1529/biophysj.104.046110",
+    "citationCount": 60
   },
   {
     "id": "the-activated-state-of-a-sodium-channel-voltage-sensor-in-a-membrane-environment",
@@ -154,7 +164,7 @@
         "name": "Intharathep, Pathumwadee"
       },
       {
-        "name": "Roux, Beno{\\^\\i}t"
+        "name": "Roux, Benoît"
       },
       {
         "name": "Perozo, Eduardo"
@@ -167,7 +177,10 @@
     "journal": "Proceedings of the National Academy of Sciences",
     "volume": "107",
     "issue": "12",
-    "pages": "5435--5440"
+    "pages": "5435–5440",
+    "doi": "10.1073/pnas.0914109107",
+    "citationCount": 55,
+    "abstract": "Direct structural insights on the fundamental mechanisms of permeation, selectivity, and gating remain unavailable for the Na(+) and Ca(2+) channel families. Here, we report the spectroscopic structural characterization of the isolated Voltage-Sensor Domain (VSD) of the prokaryotic Na(+) channel NaChBac in a lipid bilayer. Site-directed spin-labeling and EPR spectroscopy were carried out for 118 mutants covering all of the VSD. EPR environmental data were used to unambiguously assign the secondary structure elements, define membrane insertion limits, and evaluate the activated conformation of the isolated-VSD in the membrane using restrain-driven molecular dynamics simulations. The overall three-dimensional fold of the NaChBac-VSD closely mirrors those seen in KvAP, Kv1.2, Kv1.2-2.1 chimera, and MlotiK1. However, in comparison to the membrane-embedded KvAP-VSD, the structural dynamics of the NaChBac-VSD reveals a much tighter helix packing, with subtle differences in the local environment of the gating charges and their interaction with the rest of the protein. Using cell complementation assays we show that the NaChBac-VSD can provide a conduit to the transport of ions in the resting or \"down\" conformation, a feature consistent with our EPR water accessibility measurements in the activated or \"up\" conformation. These results suggest that the overall architecture of VSD's is remarkably conserved among K(+) and Na(+) channels and that pathways for gating-pore currents may be intrinsic to most voltage-sensors. Cell complementation assays also provide information about the putative location of the gating charges in the \"down/resting\" state and hence a glimpse of the extent of conformational changes during activation."
   },
   {
     "id": "structural-basis-of-lipid-driven-conformational-transitions-in-the-kvap-voltage-sensing-domain",
@@ -191,15 +204,101 @@
     "year": 2014,
     "featured": true,
     "recent": false,
-    "journal": "Nature structural \\& molecular biology",
+    "journal": "Nature Structural & Molecular Biology",
     "volume": "21",
     "issue": "2",
-    "pages": "160--166"
+    "pages": "160–166",
+    "doi": "10.1038/nsmb.2747",
+    "citationCount": 67
+  },
+  {
+    "id": "halogen-substitution-strengthens-z944-binding-to-the-human-cav3-1-calcium-channel-pore-domain-in",
+    "slug": "halogen-substitution-strengthens-z944-binding-to-the-human-cav3-1-calcium-channel-pore-domain-in",
+    "title": "Halogen substitution strengthens Z944 binding to the human Cav3.1 calcium channel pore domain: Insights from molecular dynamics simulations",
+    "authors": [
+      {
+        "name": "Khoushab, Theodore Feisal"
+      },
+      {
+        "name": "Boonamnaj, Panisak"
+      },
+      {
+        "name": "Lerttanakij, Pisit"
+      },
+      {
+        "name": "Pandey, Ras B"
+      },
+      {
+        "name": "Sompornpisut, Pornthep"
+      }
+    ],
+    "type": "article",
+    "year": 2026,
+    "doi": "10.3934/biophy.2026020",
+    "featured": false,
+    "recent": true,
+    "journal": "AIMS Biophysics",
+    "volume": "13",
+    "issue": "3",
+    "pages": "368–395",
+    "citationCount": 0,
+    "abstract": "Voltage-gated T-type calcium channels (Cav3.1) are important therapeutic targets for neurological and cardiovascular disorders; the selective blocker Z944 is among the most potent inhibitors currently available. However, the molecular basis underlying the contribution of its halogen substituents to ligand recognition remains poorly understood. In this study, all-atom molecular dynamics simulations totaling 4.8 µs were performed to investigate the binding dynamics of the human Cav3.1 pore domain in the apo state and in complex with Z944 or a dehalogenated analogue lacking the chlorine and fluorine substituents (mZ944). Ligand binding preserved the overall pore architecture while locally stabilizing the blocker-binding cavity without inducing large-scale conformational changes. Relative MM/GBSA binding-energy calculations showed more favorable calculated binding energetics for Z944 than for mZ944, primarily because of greater dispersion interactions, with domain II residues, particularly Phe956, Asn952, Leu920, and Thr921, forming the dominant energetic contributions. Dynamic interaction analyses further revealed that Z944 maintains a broader protein–ligand interaction network, whereas mZ944 displayed greater positional and conformational variability within the binding cavity. Because mZ944 was initialized from the experimentally determined Z944 pose, its persistence within the same binding cavity over the simulated timescale does not exclude alternative binding modes. Moreover, because chlorine and fluorine were removed simultaneously, the observed differences reflect their combined removal rather than their individual contributions. Analysis of ligand conformational dynamics showed that the halogenated ligand occupies a more restricted conformational ensemble, favoring well-defined torsional states compatible with stable binding. Overall, these findings indicate that the presence of the chlorine and fluorine substituents is associated with more favorable calculated binding energetics, more favorable dispersion interactions, differences in direct and water-mediated interaction patterns, and reduced ligand conformational heterogeneity. This work provides atomistic insight into the molecular mechanism of Z944 recognition and establishes structural principles that may guide the rational design of next-generation Cav3.1 inhibitors."
+  },
+  {
+    "id": "discovery-of-an-anti-inflammatory-picolinate-associated-with-attenuation-of-lps-induced-p38-mapk",
+    "slug": "discovery-of-an-anti-inflammatory-picolinate-associated-with-attenuation-of-lps-induced-p38-mapk",
+    "title": "Discovery of an anti-inflammatory picolinate associated with attenuation of LPS-induced p38 MAPK signaling",
+    "authors": [
+      {
+        "name": "Ali, Shujaat"
+      },
+      {
+        "name": "Kamran, Muhammad"
+      },
+      {
+        "name": "Abdjan, Muhammad Ikhlas"
+      },
+      {
+        "name": "Haider, Ali"
+      },
+      {
+        "name": "Khan, Muhammad Alam"
+      },
+      {
+        "name": "Ilham, Baso"
+      },
+      {
+        "name": "Ali, Mohsin"
+      },
+      {
+        "name": "Sompornpisut, Pornthep"
+      },
+      {
+        "name": "Jiang, Zi-Hua"
+      },
+      {
+        "name": "Chen, Zhen-Feng"
+      },
+      {
+        "name": "Wang, Yan"
+      },
+      {
+        "name": "Khan, Farooq-Ahmad"
+      }
+    ],
+    "type": "article",
+    "year": 2026,
+    "doi": "10.1016/j.bioorg.2026.110847",
+    "featured": false,
+    "recent": true,
+    "journal": "Bioorganic Chemistry",
+    "pages": "110847",
+    "citationCount": 0
   },
   {
     "id": "mutation-driven-adaptation-of-ace2-rbd-binding-revealed-by-integrative-molecular-dynamics-analys",
     "slug": "mutation-driven-adaptation-of-ace2-rbd-binding-revealed-by-integrative-molecular-dynamics-analys",
-    "title": "Mutation-Driven Adaptation of ACE2--RBD Binding Revealed by Integrative Molecular Dynamics Analysis.",
+    "title": "Mutation-Driven Adaptation of ACE2–RBD Binding Revealed by Integrative Molecular Dynamics Analysis.",
     "authors": [
       {
         "name": "Hoai, Linh Truong"
@@ -225,7 +324,10 @@
     "featured": false,
     "recent": true,
     "journal": "Journal of Molecular Graphics and Modelling",
-    "pages": "109361"
+    "pages": "109361",
+    "doi": "10.1016/j.jmgm.2026.109361",
+    "volume": "145",
+    "citationCount": 0
   },
   {
     "id": "physical-implausibility-of-carbohydrate-ligands-in-results-of-deep-learning-based-cofolding-meth",
@@ -252,10 +354,13 @@
     "year": 2026,
     "featured": false,
     "recent": true,
-    "journal": "Journal of chemical information and modeling",
+    "journal": "Journal of Chemical Information and Modeling",
     "volume": "66",
     "issue": "7",
-    "pages": "3456"
+    "pages": "3456–3463",
+    "doi": "10.1021/acs.jcim.5c03075",
+    "citationCount": 7,
+    "abstract": "Stereochemistry violations in AlphaFold 3 models are more prevalent than currently appreciated. Analysis of 900 carbohydrate ligands revealed that 85.8% have errors, mainly in chirality but also including bond conversions (15.2%), planar ring distortions (3.9%), aromatic ring formations (2.5%), and improper structural configurations (0.9%). Boltz-1x reduced most violations dramatically but increased improper configurations to 22.1%, notably in N-acetyl-α-neuraminic acid. The BondedAtomPairs protocol reduced stereochemical issues but lost the reducing-end anomeric oxygen, highlighting ongoing challenges in accurate carbohydrate modeling."
   },
   {
     "id": "structural-and-dynamic-perturbations-in-the-ryr1-selectivity-filter-induced-by-ala4893-mutations",
@@ -279,10 +384,13 @@
     "year": 2026,
     "featured": false,
     "recent": true,
-    "journal": "ACS omega",
+    "journal": "ACS Omega",
     "volume": "11",
     "issue": "13",
-    "pages": "21321"
+    "pages": "21321–21338",
+    "doi": "10.1021/acsomega.6c01048",
+    "citationCount": 2,
+    "abstract": "Mutations at Ala4893 within the selectivity filter (SF) of ryanodine receptor 1 (RyR1) are associated with distinct clinical phenotypes, including malignant hyperthermia (MH) and congenital myopathy. Here, we employed atomistic molecular dynamics simulations to examine how four Ala4893 variants (A4893T, A4893S, A4893P, and A4893G) influence the structure, dynamics, and energetic features of the RyR1 pore domain. The A4893T mutation is associated with an expanded SF geometry, increased local flexibility, enhanced intra-subunit hydrogen bonding, and reduced inter-subunit coupling, features that are consistent with a destabilized pore architecture. In contrast, A4893P favors pore compaction and backbone rigidification, accompanied by strengthened inter-subunit salt bridges, indicative of a more constrained pore ensemble. The A4893S and A4893G variants display intermediate behavior, characterized by variant-specific shifts in backbone dihedral distributions and hydrogen-bonding networks. Dynamic cross-correlation analyses further reveal mutation-dependent changes in coordinated motions across the S5 helix, selectivity filter, and S6 segment. Together, these results provide atomistic insight into how substitutions at Ala4893 reshape the structural and dynamic landscape of the RyR1 selectivity filter and offer a mechanistic framework for interpreting mutation-dependent functional outcomes reported experimentally."
   },
   {
     "id": "a-lattice-monte-carlo-model-for-amyloid-fibril-formation",
@@ -309,7 +417,10 @@
     "journal": "Biophysics and Physicobiology",
     "volume": "23",
     "issue": "2",
-    "pages": "e230015"
+    "pages": "e230015",
+    "doi": "10.2142/biophysico.bppb-v23.0015",
+    "citationCount": 1,
+    "abstract": "Proteins can aggregate to form amyloid fibrils, which are associated with a group of diseases collectively known as amyloidoses. Molecular dynamics simulations are widely used to study protein aggregation; however, it remains computationally challenging to investigate the entire aggregation process, from initial nucleation to the formation of mature amyloid fibrils, within a single simulation. In this study, we propose a Monte Carlo simulation based on a mathematical lattice model in which proteins are represented as spheres on a lattice. Motivated by the role of intramolecular β-sheet structures in accelerating aggregation, we classify protein states into three categories: monomer, intermediate possessing an intramolecular β-sheet structure, and fibril. By tuning the monomer-to-intermediate transition probability P MI and the intermediate-to-fibril transition probability P IF, both kinetics and morphology of amyloid fibril formation can be systematically controlled. When P MI is low, a lag time appears in the early stage of aggregation, whereas increasing P MI shortens the lag time. High values of both P MI and P IF lead to rapid aggregation and the formation of many short fibrils, while low values result in slower aggregation and fewer but longer fibrils. These results are consistent with experimental observations and indicate that amyloid fibril formation can be understood as a crystal growth process. This approach is expected to provide further insight into the universal mechanisms of amyloid fibril formation in homogeneous aqueous environments, as well as in heterogeneous and nonequilibrium systems."
   },
   {
     "id": "cooperative-roles-of-w882-and-w996-in-state-dependent-dantrolene-stabilization-within-the-ryr1-p",
@@ -329,10 +440,10 @@
         "name": "Pandey, Ras B"
       },
       {
-        "name": "Sams{\\'o}, Montserrat"
+        "name": "Samsó, Montserrat"
       },
       {
-        "name": "Schr{\\\"o}der, Christian"
+        "name": "Schröder, Christian"
       },
       {
         "name": "Sompornpisut, Pornthep"
@@ -343,7 +454,10 @@
     "featured": false,
     "recent": true,
     "journal": "Journal of Molecular Graphics and Modelling",
-    "pages": "109525"
+    "pages": "109525",
+    "doi": "10.1016/j.jmgm.2026.109525",
+    "volume": "148",
+    "citationCount": 0
   },
   {
     "id": "in-silico-evaluation-of-hyaluronic-acid-nanoparticle-stability-and-drug-encapsulation-using-mole",
@@ -370,7 +484,10 @@
     "journal": "Molecular Simulation",
     "volume": "51",
     "issue": "1",
-    "pages": "32--45"
+    "pages": "32–45",
+    "doi": "10.1080/08927022.2024.2443002",
+    "citationCount": 0,
+    "abstract": "Hyaluronic acid-based nanoparticles (HA-NPs) hold promise for drug delivery due to their biocompatibility and biodegradability. However, limited molecular simulations exist to understand their behaviour. This study utilises molecular dynamics to investigate the potential of two HA-NP models: acetylated hyaluronic acid nanoparticles (AcHA-NPs) and hyaluronic acid-ceramide nanoparticles (HACe-NPs), as drug delivery vehicles. We compared the stability and drug loading characteristics of HACe-NPs with different compositions to AcHA-NPs. AcHA-NPs displayed a random, amorphous structure, offering no specific binding sites. The simulations revealed that HACe-NPs exhibit superior stability in aqueous solution compared to AcHA-NPs, which require a high content of organic solvents for stability. Additionally, HACe-NPs self-assembled into micelle-like structures with a well-defined hydrophobic core, potentially providing more efficient drug encapsulation sites compared to the seemingly amorphous structure of AcHA-NPs. Furthermore, the study suggests the presence of specific binding sites within the HACe-NP core for drug molecules, potentially leading to more controlled drug loading. While the simulated nanoparticle size was smaller than experimentally observed sizes, this in silico study provides valuable insights into the fundamental behaviour of HACe-NPs. These findings can guide future research efforts towards optimising HACe-NP design for larger, yet stable, nanoparticles with desired drug loading properties."
   },
   {
     "id": "molecular-determinants-of-mg2-mediated-inhibition-in-ryr1-insights-from-computational-approaches",
@@ -390,7 +507,7 @@
         "name": "Pandey, Ras B"
       },
       {
-        "name": "Sams{\\'o}, Montserrat"
+        "name": "Samsó, Montserrat"
       },
       {
         "name": "Sompornpisut, Pornthep"
@@ -400,10 +517,13 @@
     "year": 2025,
     "featured": false,
     "recent": true,
-    "journal": "ACS omega",
+    "journal": "ACS Omega",
     "volume": "10",
     "issue": "28",
-    "pages": "30757"
+    "pages": "30757–30772",
+    "doi": "10.1021/acsomega.5c03018",
+    "citationCount": 2,
+    "abstract": "We investigated Mg2+-mediated inhibition of RyR1 by analyzing solvation, permeation, and binding interactions of Mg2+, Ca2+, Na+, and K+ across three functional states: Ca2+-activated (opRyR1), closed (clRyR1), and Mg2+-inhibited (HMg2+RyR1). Using molecular dynamics simulations, potential of mean force (PMF) analysis, quantum mechanical calculations, and MM-GBSA binding free energy calculations, we identified the structural and energetic determinants of Mg2+ inhibition. Our water occupancy analysis reveals that Mg2+ binding at D4945 stabilizes the S6 helical arrangement within the cytoplasmic vestibule in the HMg2+RyR1 state, maintaining a narrowed pore and reducing water accessibility. PMF calculations show that Mg2+ encounters the highest energy barriers, effectively restricting its permeation. Among the studied ions, Mg2+ exhibits the strongest affinity at the D4945 site, particularly in the HMg2+RyR1 state, reinforcing its inhibitory role. Binding energy analyses reveal that Mg2+ in HMg2+RyR1 has the lowest mobility and the most favorable binding free energy, indicating a highly stable ion-protein interaction and stronger retention in the closed and inhibited states. Additionally, Mg2+ binding is primarily stabilized by electrostatic interactions, which dominate over nonpolar contributions. These findings provide a comprehensive understanding of Mg2+-mediated RyR1 inhibition and offer critical insights into ion-specific regulation within the channel, further supporting structural models that highlight Mg2+'s role in stabilizing the closed conformation."
   },
   {
     "id": "a-novel-dhp-nh2-fluorescent-dye-for-the-determination-of-water-content-in-organic-solvents-rice-",
@@ -434,12 +554,16 @@
     "featured": false,
     "recent": true,
     "journal": "Sensors International",
-    "pages": "100349"
+    "pages": "100349",
+    "doi": "10.1016/j.sintl.2025.100349",
+    "volume": "7",
+    "citationCount": 4,
+    "abstract": "A novel aminodihydropyridine derivative ( DHP-NH 2 ) was synthesized from hydrazine via a tandem cyclotrimerization of methyl propiolate. DHP-NH 2 distinguishably exhibited either strong fluorescence in aprotic solvents or weak fluorescence in protic solvents. Its fluorescence quenching in THF and MeCN was quantitatively determined in the presence of water content, demonstrating the limit of detection (LOD) of 0.036 %wt and 0.014 %wt in THF and MeCN, respectively. The critical hydrogen-bonding interactions between water molecules and the amino group of DHP-NH 2 were found to stabilize its excited state, supporting a quenching mechanism as confirmed by DFT/TDDFT calculations. To apply this DHP-NH 2 probe for on-site analysis, smartphone-based photography together with the ImageJ program was employed for the moisture detection with the LOD of 0.28 %wt in MeCN. Moreover, the trace amount of moisture in organic solvents and solid samples (rice and aspirin) was successfully detected by using this developed method. In addition, we successfully immobilized the DHP derivative onto the cellulose paper to be used as a portable test strip for determining water content in MeCN by naked-eye detection."
   },
   {
     "id": "alpha-glucosidase-inhibitors-from-the-leaves-of-cannabis-sativa-structure-activity-relationship-",
     "slug": "alpha-glucosidase-inhibitors-from-the-leaves-of-cannabis-sativa-structure-activity-relationship-",
-    "title": "$\\alpha$-Glucosidase Inhibitors from the Leaves of Cannabis sativa: Structure--Activity Relationship, Kinetic Investigation, and Molecular Docking",
+    "title": "α-Glucosidase Inhibitors from the Leaves of Cannabis sativa: Structure–Activity Relationship, Kinetic Investigation, and Molecular Docking",
     "authors": [
       {
         "name": "Nguyen, Anh-Khoa"
@@ -470,12 +594,15 @@
     "journal": "Journal of Agricultural and Food Chemistry",
     "volume": "73",
     "issue": "33",
-    "pages": "20900--20915"
+    "pages": "20900–20915",
+    "doi": "10.1021/acs.jafc.5c08443",
+    "citationCount": 6,
+    "abstract": "Cannabis sativa L. is a valuable agricultural crop, extensively utilized in various fields and comprising diverse chemical constituents. In preliminary experiments for rat intestinal α-glucosidase inhibition, the methanolic extract of Cannabis sativa demonstrated potential for inhibiting maltase and sucrase. Bioassay-guided isolation led to 30 metabolites, including five new cannabinoids (1, 2, 3, 4, 30) and four new spiroindans (5, 6, 10, 11). Their structures were elucidated using spectroscopic techniques such as NMR, and absolute configurations were determined by Mosher's method. Cannabinoids were the main contributors to inhibitory potency (IC50: 0.09-0.8 mM), while spiroindans and simple phenolics showed lower activity (IC50: 1.0-2.2 mM). 8-Hydroxycannabinol (18) was the most potent inhibitor retarding the enzymes through a noncompetitive mechanism. Molecular dynamics simulations of compounds 15 and 18 showed that hydrogen bonding between phenolic hydroxyl groups and specific amino acid residues at the allosteric site was essential for strong α-glucosidase binding."
   },
   {
     "id": "evaluation-of-various-magnetic-ferrite-nanoparticles-for-methionine-gamma-lyase-mgl-immobilizati",
     "slug": "evaluation-of-various-magnetic-ferrite-nanoparticles-for-methionine-gamma-lyase-mgl-immobilizati",
-    "title": "Evaluation of Various Magnetic Ferrite Nanoparticles for Methionine $\\gamma$-Lyase (MGL) Immobilization: Enhanced Stability and Catalytic Performance of Nanoenzyme Carriers",
+    "title": "Evaluation of Various Magnetic Ferrite Nanoparticles for Methionine γ-Lyase (MGL) Immobilization: Enhanced Stability and Catalytic Performance of Nanoenzyme Carriers",
     "authors": [
       {
         "name": "Febriansyah, Rahmaga"
@@ -509,10 +636,13 @@
     "year": 2025,
     "featured": false,
     "recent": true,
-    "journal": "ACS omega",
+    "journal": "ACS Omega",
     "volume": "10",
     "issue": "41",
-    "pages": "48130"
+    "pages": "48130–48145",
+    "doi": "10.1021/acsomega.5c04461",
+    "citationCount": 0,
+    "abstract": "Methionine γ-lyase (MGL), a methionine-starvation enzyme, has garnered significant attention for its potential applications in targeting methionine-dependent cancer cells. Here, we report the successful immobilization of His-tagged MGL onto magnetic ferrite nanoparticles (MF MNPs) supports functionalized with modified Nα, Nα-bis-(carboxymethyl)-l-lysine (Ni-mANTA), exploiting both the magnetic core and surface complexation to enhance MGL's stability and catalytic performance. Ferrite support cores containing Ni2+, Fe2+, Co2+, and Zr4+ were synthesized and characterized using XRD, VSM, BET, EDS, ICP-OES, FTIR, XPS, TGA, and DLS analysis and then for MGL immobilization (MGL@Ni-mANTA/MF MNPs). Among the prepared systems, Ni-mANTA/NiF MNPs demonstrated the highest adsorption capacity (11,800 mg g-1) and retained at least 65% of their activity after 15 days at 4 °C, while exhibiting thermal stability up to 55 °C with pH 7-8 and remarkable recyclability across ten reuse cycles. The XPS spectra revealed the existence of Ni2+-N bonds, thereby providing a robust interaction of the His-tagged molecules following immobilization. Moreover, DFT calculations demonstrated that the support Ni-mANTA/NiF MNPs exhibit a dual surface affinity. This significantly enhances their binding to the His-tagged MGL compared to NiF MNPs alone, attributed to the improved stability and performance of MGL. This study offers a foundation for developing stable nanoenzyme carriers. These findings highlight the potential of tailored MNPs to advance the development of robust enzymatic systems for therapeutic applications of MGL. The findings provide a foundation for MGL@Ni-mANTA/MFs' further therapeutic potential in biological conditions."
   },
   {
     "id": "probing-domain-interactions-in-a-large-multimeric-protein-molecular-dynamics-and-bioinformatic-a",
@@ -532,7 +662,7 @@
         "name": "Pandey, Ras B"
       },
       {
-        "name": "Sams{\\'o}, Montserrat"
+        "name": "Samsó, Montserrat"
       },
       {
         "name": "Sompornpisut, Pornthep"
@@ -545,7 +675,10 @@
     "journal": "Physical Biology",
     "volume": "22",
     "issue": "6",
-    "pages": "066004"
+    "pages": "066004",
+    "doi": "10.1088/1478-3975/ae10f7",
+    "citationCount": 2,
+    "abstract": "The ryanodine receptor isoform-1 (RyR1) is a large intracellular calcium release channel essential for skeletal muscle contraction. While cryo-electron microscopy has revealed structural snapshots of RyR1 in closed and open states, the dynamic features associated with calcium-dependent gating remain incompletely understood. In this study, we integrated all-atom molecular dynamics (MD) simulations with domain-level bioinformatics analyses to characterize and compare the structural dynamics of RyR1 in its closed and open conformations. Our simulations revealed distinct structural differences, including domain flexibility patterns, solvent accessibility, and hydrogen bonding networks, between the closed and open states. The closed state exhibited more extensive inter-subunit contacts and stable hydrogen-bonding networks, supporting a compact architecture characterized by inter-subunit domain engagement and intra-subunit domain loosening. In contrast, the open state showed increased solvent exposure and reduced inter-subunit interactions, reflecting inter-subunit domain loosening coupled with intra-subunit domain engagement, particularly in regions connecting the cytoplasmic and pore-forming domains. The comparative approach provides structural perspectives on how calcium binding may contribute to RyR1's conformational organization relevant to gating function. Our findings highlight the utility of integrating MD simulations with domain-scale analyses to investigate large protein complexes and generate hypotheses for future experimental validation."
   },
   {
     "id": "distinct-thermal-response-of-sars-cov-2-spike-proteins-s1-and-s2-by-coarse-grained-simulations",
@@ -575,7 +708,10 @@
     "journal": "Biophysica",
     "volume": "5",
     "issue": "4",
-    "pages": "50"
+    "pages": "50",
+    "doi": "10.3390/biophysica5040050",
+    "citationCount": 0,
+    "abstract": "Large-scale computer simulations were employed to investigate the conformational response of the spike protein components S1 and S2 using a coarse-grained model. Temperature was systematically varied to assess the balance between stabilizing residue–residue interactions and thermal fluctuations. The resulting contact profiles reveal distinct segmental reorganization and self-assembly behaviors between S1 and S2. At lower, thermoresponsive temperatures, pronounced segmental globularization occurs in the N-terminal domain (NTD; M153–K202) and receptor-binding domain (RBD; E406–E471) of S1, whereas S2 exhibits alternating regions of high and low contact density. Increasing temperature reduces this segmental globularization, leaving only minor persistence at elevated temperatures. The temperature dependence of the radius of gyration (Rg) further demonstrates the contrasting thermal behaviors of S1 and S2. For S1, Rg increases continuously and monotonically with temperature, reaching a steady-state value approximately 50% higher than that at low temperature. In contrast, S2 displays a non-monotonic response: Rg initially rises to a maximum nearly sevenfold higher than its low-temperature value, then decreases with further temperature increase. Scaling analysis of the structure factor reveals that the globularity of S1 diminishes significantly upon heating, while S2 becomes modestly more compact yet retains its predominantly fibrous character."
   },
   {
     "id": "interplay-between-mg2-and-ca2-at-multiple-sites-of-the-ryanodine-receptor",
@@ -610,7 +746,7 @@
         "name": "Sompornpisut, Pornthep"
       },
       {
-        "name": "Sams{\\'o}, Montserrat"
+        "name": "Samsó, Montserrat"
       }
     ],
     "type": "article",
@@ -620,7 +756,10 @@
     "journal": "Nature Communications",
     "volume": "15",
     "issue": "1",
-    "pages": "4115"
+    "pages": "4115",
+    "doi": "10.1038/s41467-024-48292-3",
+    "citationCount": 25,
+    "abstract": "RyR1 is an intracellular Ca2+ channel important in excitable cells such as neurons and muscle fibers. Ca2+ activates it at low concentrations and inhibits it at high concentrations. Mg2+ is the main physiological RyR1 inhibitor, an effect that is overridden upon activation. Despite the significance of Mg2+-mediated inhibition, the molecular-level mechanisms remain unclear. In this work we determined two cryo-EM structures of RyR1 with Mg2+ up to 2.8 Å resolution, identifying multiple Mg2+ binding sites. Mg2+ inhibits at the known Ca2+ activating site and we propose that the EF hand domain is an inhibitory divalent cation sensor. Both divalent cations bind to ATP within a crevice, contributing to the precise transmission of allosteric changes within the enormous channel protein. Notably, Mg2+ inhibits RyR1 by interacting with the gating helices as validated by molecular dynamics. This structural insight enhances our understanding of how Mg2+ inhibition is overcome during excitation."
   },
   {
     "id": "deciphering-molecular-basis-of-pesticide-induced-recurrent-pregnancy-loss-insights-from-transcri",
@@ -647,7 +786,10 @@
     "journal": "Toxicology Mechanisms and Methods",
     "volume": "34",
     "issue": "5",
-    "pages": "527--544"
+    "pages": "527–544",
+    "doi": "10.1080/15376516.2024.2307975",
+    "citationCount": 2,
+    "abstract": "Recent studies have revealed a notable connection between pesticide exposure and Recurrent Pregnancy Loss (RPL), yet the precise molecular underpinning of this toxicity remains elusive. Through the alignment of Differentially Expressed Genes (DEGs) of healthy and RPL patients with the target genes of 9 pesticide components, we identified a set of 12 genes responsible for RPL etiology. Interestingly, biological process showed that besides RPL, those 12 genes also associated with preeclampsia and cardiovascular disease. Enrichment analysis showed the engagement of these genes associated with essential roles in the molecular transport of small molecules, as well as the aldosterone-regulated sodium reabsorption, endocrine and other factor-regulated calcium reabsorption, mineral absorption, ion homeostasis, and ion transport by P-type ATPases. Notably, the crosstalk targets between pesticide components played crucial roles in influencing RPL results, suggesting a role in attenuating pesticide agents that contribute to RPL. It is important to note that non-significant concentration of the pesticide components observed in both control and RPL samples should not prematurely undermine the potential for pesticides to induce RPL in humans. This study emphasizes the complexity of pesticide induced RPL and highlights avenues for further research and precautionary measures."
   },
   {
     "id": "comparative-omics-analysis-for-novel-target-discovery-in-plant-pathogens-a-case-study-for-magnap",
@@ -674,7 +816,10 @@
     "journal": "Plant Pathology",
     "volume": "73",
     "issue": "3",
-    "pages": "564--577"
+    "pages": "564–577",
+    "doi": "10.1111/ppa.13840",
+    "citationCount": 4,
+    "abstract": "The central concern surrounding chemical pesticide application is its potential adverse effects on non‐target organisms. For fungal pathogens, the search for specific targets has been complicated by the similarities in pathways shared between these pathogens and humans. We present a comprehensive strategy, integrating comparative omics and bioinformatics, to pinpoint precise targets for fungicides effective against the fungal pathogen Magnaporthe oryzae, responsible for rice blast disease. Our approach involves subtractive metabolic pathways, homology screening and target prioritization. Through subtractive metabolic analysis, we identified three unique M. oryzae pathways, distinct from human and rice. Nonredundant protein sequences were subsequently subjected to BLASTP screening against human and rice, as well as other databases from diverse organisms. Target subcellular localization was predicted using eight tools, including artificial intelligence and a deep‐learning method. A comprehensive examination of biological processes was conducted, including gene expression, protein–protein interactions, network enrichment, broad‐spectrum activity and physicochemical analysis. Glutamate 5‐kinase emerged as the prime candidate for targeted fungicide development, promising progress in precision‐oriented solutions."
   },
   {
     "id": "significance-of-zn2-in-ryr1-for-structural-integrity-and-ligand-binding-insight-from-molecular-d",
@@ -688,7 +833,7 @@
         "name": "Boonamnaj, Panisak"
       },
       {
-        "name": "Sams{\\'o}, Montserrat"
+        "name": "Samsó, Montserrat"
       },
       {
         "name": "Sompornpisut, Pornthep"
@@ -698,10 +843,13 @@
     "year": 2024,
     "featured": false,
     "recent": true,
-    "journal": "The Journal of Physical chemistry. B",
+    "journal": "The Journal of Physical Chemistry B",
     "volume": "128",
     "issue": "19",
-    "pages": "4670"
+    "pages": "4670–4684",
+    "doi": "10.1021/acs.jpcb.4c01189",
+    "citationCount": 6,
+    "abstract": "Ryanodine receptor type 1 (RyR1) is a Ca2+-release channel central to skeletal muscle excitation-contraction (EC) coupling. RyR1's cryo-EM structures reveal a zinc-finger motif positioned within the cytoplasmic C-terminal domain (CTD). Yet, owing to limitations in cryo-EM resolution, RyR1 structures lack precision in detailing the metal coordination structure, prompting the need for an accurate model. In this study, we employed molecular dynamics (MD) simulations and the density functional theory (DFT) method to refine the binding characteristics of Zn2+ in the zinc-finger site of the RyR1 channel. Our findings also highlight substantial conformational changes in simulations conducted in the absence of Zn2+. Notably, we observed a loss of contact at the interface between protein domains proximal to the zinc-finger site, indicating a crucial role of Zn2+ in maintaining structural integrity and interdomain interactions within RyR1. Furthermore, this study provides valuable insights into the modulation of ATP, Ca2+, and caffeine binding, shedding light on the intricate relationship between Zn2+ coordination and the dynamic behavior of RyR1. Our integrative approach combining MD simulations and DFT calculations enhances our understanding of the molecular mechanisms governing ligand binding in RyR1."
   },
   {
     "id": "evaluating-the-binding-modes-of-hepatitis-b-e-antigen-inhibitor-by-in-silico-method",
@@ -712,9 +860,13 @@
         "name": "Yogboworn, Wigrom"
       }
     ],
-    "type": "article",
+    "type": "dissertation",
     "year": 2024,
     "featured": false,
-    "recent": true
+    "recent": true,
+    "doi": "10.58837/chula.the.2024.310",
+    "journal": "Chula Digiverse",
+    "citationCount": 0,
+    "abstract": "Hepatitis B, caused by the hepatitis B virus (HBV), is a significant global health concern, primarily affecting the liver and leading to severe complications, including drug resistance and chronic infection. Numerous studies have linked these conditions to the presence of hepatitis B core antigen (HBcAg) and hepatitis B e antigen (HBeAg). HBeAg, in particular, is known to have the innate immune response, resulting in diminished immunity and delayed disease diagnosis and treatment. Despite this, the molecular structure and interactions between inhibitors and HBeAg remain poorly understood, posing a significant challenge to the development of effective treatments. This work employs molecular dynamics simulations to elucidate the interactions between HBeAg and the core protein allosteric modulator, HAP_R01. The simulations revealed stable protein-ligand complexes for both antigens, with key amino acid residues such as Ser141, Ser151, Thr33, Thr142, Thr43, Trp102, Trp112, Leu30 and Leu140 contributing to ligand binding. Notable distinctions were observed, including unique interactions involving Asp29 and Tyr118 in HBcAg. Critical binding residues like Trp102, Trp112, and Thr142 facilitated strong hydrogen bonds, enhancing ligand stability. Additionally, water-mediated interactions were identified, particularly involving Thr43, Leu140, and Ser141, further enhancing inhibitor efficacy. These findings highlight the structural rigidity of HBcAg, essential for capsid assembly, and the increased flexibility of HBeAg, advantageous for immune evasion. These contrasting dynamics reflect the antigens' distinct biological roles and provide a foundation for designing selective therapeutic inhibitors targeting HBV. Insights from this study contribute to advancing the development of effective treatments against hepatitis B by identifying key residues and interaction networks crucial for ligand binding and stability."
   }
 ]

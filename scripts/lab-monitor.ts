@@ -1,9 +1,9 @@
-import { exec } from 'node:child_process';
+import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const execAsync = promisify(exec);
+const execFileAsync = promisify(execFile);
 
 export interface GpuInfo {
   model: string;
@@ -48,33 +48,49 @@ export interface LabClusterSummary {
 
 let cachedSummary: LabClusterSummary | null = null;
 let lastFetchTime = 0;
+let inFlightFetch: Promise<LabClusterSummary> | null = null;
 const CACHE_TTL_MS = 5000;
 
-export function loadLabConfig() {
-  let mouse4Content = '';
-  try {
-    mouse4Content = fs.readFileSync('/home/ps012/mouse4', 'utf-8');
-  } catch {
-    console.warn('Could not read /home/ps012/mouse4, using fallback credentials');
+const DEFAULT_IPS = [
+  '192.207.64.20', '192.207.64.39', '192.207.64.65', '192.207.64.71',
+  '192.207.64.72', '192.207.64.84', '192.207.64.85', '192.207.64.86',
+  '192.207.64.87', '192.207.64.88', '192.207.64.89', '192.207.64.90',
+  '192.207.64.91', '192.207.64.92', '192.207.64.93', '192.207.64.94',
+  '192.207.64.95', '192.207.64.96', '192.207.64.97', '192.207.64.98', '192.207.64.99',
+  '192.207.64.100', '192.207.64.138', '192.207.64.142', '192.207.64.144',
+  '192.207.64.147', '192.207.64.149',
+];
+
+export function loadLabConfig(): { username: string; ips: string[] } {
+  const envUser = process.env.LAB_SSH_USER?.trim();
+  const envNodes = process.env.LAB_NODES
+    ? process.env.LAB_NODES.split(/[\s,]+/).map((s) => s.trim()).filter(Boolean)
+    : [];
+
+  let mouse4Username = '';
+  let mouse4Ips: string[] = [];
+
+  if (!envUser || envNodes.length === 0) {
+    try {
+      const mouse4Content = fs.readFileSync('/home/ps012/mouse4', 'utf-8');
+      const userMatch = mouse4Content.match(/username="([^"]+)"/);
+      if (userMatch) {
+        mouse4Username = userMatch[1];
+      }
+      mouse4Ips = [...mouse4Content.matchAll(/"(192\.\d+\.\d+\.\d+)"/g)].map((m) => m[1]);
+    } catch {
+      // Optional /home/ps012/mouse4 not present; use env vars or defaults
+    }
   }
 
-  const userMatch = mouse4Content.match(/username="([^"]+)"/);
-  const passMatch = mouse4Content.match(/password="([^"]+)"/);
-  const ipMatches = [...mouse4Content.matchAll(/"(192\.\d+\.\d+\.\d+)"/g)].map((m) => m[1]);
+  const username = envUser || mouse4Username || 'ps012';
+  const ips = envNodes.length > 0
+    ? [...new Set(envNodes)]
+    : mouse4Ips.length > 0
+      ? [...new Set(mouse4Ips)]
+      : [...DEFAULT_IPS];
 
-  const username = userMatch ? userMatch[1] : (process.env.LAB_SSH_USER || 'ps012');
-  const password = passMatch ? passMatch[1] : (process.env.LAB_SSH_PASSWORD || '');
-  const ips = ipMatches.length > 0 ? [...new Set(ipMatches)] : [
-    '192.207.64.20', '192.207.64.39', '192.207.64.65', '192.207.64.71',
-    '192.207.64.72', '192.207.64.84', '192.207.64.85', '192.207.64.86',
-    '192.207.64.87', '192.207.64.88', '192.207.64.89', '192.207.64.90',
-    '192.207.64.91', '192.207.64.92', '192.207.64.93', '192.207.64.94',
-    '192.207.64.95', '192.207.64.96', '192.207.64.97', '192.207.64.98', '192.207.64.99',
-    '192.207.64.100', '192.207.64.138', '192.207.64.142', '192.207.64.144',
-    '192.207.64.147', '192.207.64.149',
-  ];
-
-  return { username, password, ips };
+  return { username, ips };
 }
 
 function cleanCpuName(raw: string): string {
@@ -120,11 +136,20 @@ fi
 `
 ).toString('base64');
 
-export async function fetchNodeStatus(ip: string, username: string, pass: string): Promise<NodeStatus> {
-  const sshCmd = `sshpass -p "${pass}" ssh -o ConnectTimeout=2 -o StrictHostKeyChecking=no -o ControlMaster=auto -o ControlPath="/tmp/ssh-%r@%h:%p" -o ControlPersist=60s ${username}@${ip} 'echo "${REMOTE_B64_SCRIPT}" | base64 -d | bash'`;
+export async function fetchNodeStatus(ip: string, username: string): Promise<NodeStatus> {
+  const sshArgs = [
+    '-o', 'BatchMode=yes',
+    '-o', 'ConnectTimeout=2',
+    '-o', 'StrictHostKeyChecking=accept-new',
+    '-o', 'ControlMaster=auto',
+    '-o', 'ControlPath=/tmp/ssh-%r@%h:%p',
+    '-o', 'ControlPersist=60s',
+    `${username}@${ip}`,
+    `echo ${REMOTE_B64_SCRIPT} | base64 -d | bash`,
+  ];
 
   try {
-    const { stdout } = await execAsync(sshCmd, { timeout: 4000 });
+    const { stdout } = await execFileAsync('ssh', sshArgs, { timeout: 4000 });
     const parts = stdout.split('---SPLIT---');
     const gpuPart = (parts[0] || '').trim();
     const sysPart = (parts[1] || '').trim();
@@ -194,13 +219,8 @@ export async function fetchNodeStatus(ip: string, username: string, pass: string
   }
 }
 
-export async function fetchAllNodes(forceRefresh = false): Promise<LabClusterSummary> {
-  const now = Date.now();
-  if (!forceRefresh && cachedSummary && now - lastFetchTime < CACHE_TTL_MS) {
-    return cachedSummary;
-  }
-
-  const { username, password, ips } = loadLabConfig();
+async function runClusterFetch(): Promise<LabClusterSummary> {
+  const { username, ips } = loadLabConfig();
   // Sort IPs naturally
   ips.sort((a, b) => {
     const numA = parseInt(a.split('.').pop() || '0', 10);
@@ -211,7 +231,7 @@ export async function fetchAllNodes(forceRefresh = false): Promise<LabClusterSum
   const startTime = Date.now();
   console.log(`[${new Date().toLocaleTimeString('th-TH')}] Grepping live data from ${ips.length} lab nodes...`);
 
-  const nodes = await Promise.all(ips.map((ip) => fetchNodeStatus(ip, username, password)));
+  const nodes = await Promise.all(ips.map((ip) => fetchNodeStatus(ip, username)));
   const fetchDurationMs = Date.now() - startTime;
   const onlineNodesList = nodes.filter((n) => n.status === 'online');
   const onlineNodes = onlineNodesList.length;
@@ -268,25 +288,44 @@ export async function fetchAllNodes(forceRefresh = false): Promise<LabClusterSum
   };
 
   cachedSummary = summary;
-  lastFetchTime = now;
+  lastFetchTime = Date.now();
 
   // Save to public/data/lab-status.json and src/data/lab-status.json for static fallback / build
-  try {
-    const publicDataDir = path.resolve(process.cwd(), 'public/data');
-    if (!fs.existsSync(publicDataDir)) {
-      fs.mkdirSync(publicDataDir, { recursive: true });
-    }
-    fs.writeFileSync(path.join(publicDataDir, 'lab-status.json'), JSON.stringify(summary, null, 2), 'utf-8');
+  if (!process.env.VITEST && process.env.NODE_ENV !== 'test') {
+    try {
+      const publicDataDir = path.resolve(process.cwd(), 'public/data');
+      if (!fs.existsSync(publicDataDir)) {
+        fs.mkdirSync(publicDataDir, { recursive: true });
+      }
+      fs.writeFileSync(path.join(publicDataDir, 'lab-status.json'), JSON.stringify(summary, null, 2), 'utf-8');
 
-    const srcDataDir = path.resolve(process.cwd(), 'src/data');
-    if (fs.existsSync(srcDataDir)) {
-      fs.writeFileSync(path.join(srcDataDir, 'lab-status.json'), JSON.stringify(summary, null, 2), 'utf-8');
+      const srcDataDir = path.resolve(process.cwd(), 'src/data');
+      if (fs.existsSync(srcDataDir)) {
+        fs.writeFileSync(path.join(srcDataDir, 'lab-status.json'), JSON.stringify(summary, null, 2), 'utf-8');
+      }
+    } catch (err) {
+      console.error('Failed to write lab-status.json:', err);
     }
-  } catch (err) {
-    console.error('Failed to write lab-status.json:', err);
   }
 
   return summary;
+}
+
+export async function fetchAllNodes(forceRefresh = false): Promise<LabClusterSummary> {
+  const now = Date.now();
+  if (!forceRefresh && cachedSummary && now - lastFetchTime < CACHE_TTL_MS) {
+    return cachedSummary;
+  }
+
+  if (inFlightFetch) {
+    return inFlightFetch;
+  }
+
+  inFlightFetch = runClusterFetch().finally(() => {
+    inFlightFetch = null;
+  });
+
+  return inFlightFetch;
 }
 
 if (process.argv[1] && process.argv[1].endsWith('lab-monitor.ts')) {
@@ -308,5 +347,8 @@ if (process.argv[1] && process.argv[1].endsWith('lab-monitor.ts')) {
         : '---';
       console.log(`${n.ip.padEnd(15)} | ${statusStr} | ${cpuStr}   | ${gpuStr.padEnd(36)} | ${tempStr}`);
     }
+  }).catch((err) => {
+    console.error('Failed to fetch lab cluster status:', err);
+    process.exitCode = 1;
   });
 }

@@ -5,5 +5,8 @@ export const siteSchema = z.object({
   description: localizedTextSchema, defaultLocale: z.enum(['en', 'th']),
   supportedLocales: z.array(z.enum(['en', 'th'])), authorId: z.string(),
   institutionalDisclaimer: localizedTextSchema,
-  contact: z.object({ email: z.email(), website: z.url().optional() }),
+  contact: z.object({
+    email: z.union([z.email(), z.literal('')]).optional(),
+    website: z.union([z.url(), z.literal('')]).optional(),
+  }),
 });

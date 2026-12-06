@@ -1,6 +1,6 @@
 {
   "courseCode": "2302236",
-  "courseTitle": "",
+  "courseTitle": "Course 2302236",
   "lectureCount": 54,
   "lectures": [
     {
@@ -60,7 +60,7 @@
     },
     {
       "chapter": "Rate of Reactions-12",
-      "topic": " Elementary Reaction-2",
+      "topic": "Elementary Reaction-2",
       "youtube": "https://youtu.be/LuI8KMuUk1U"
     },
     {

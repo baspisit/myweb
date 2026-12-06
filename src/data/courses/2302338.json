@@ -1,6 +1,6 @@
 {
   "courseCode": "2302338",
-  "courseTitle": "",
+  "courseTitle": "Course 2302338",
   "lectureCount": 43,
   "lectures": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "chapter": "Rovibration",
-      "topic": "02: Quantum Mechanics of Vibration: Overview ",
+      "topic": "02: Quantum Mechanics of Vibration: Overview",
       "youtube": "https://youtu.be/-eudeZT0teo"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "chapter": "Rovibration",
-      "topic": "04: Rovibration Energy  ",
+      "topic": "04: Rovibration Energy",
       "youtube": "https://youtu.be/ADlSqcn_9dk"
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "chapter": "Electronic transition",
-      "topic": "02: Principle of electronic transition ",
+      "topic": "02: Principle of electronic transition",
       "youtube": "https://youtu.be/yobxExj4WK0"
     },
     {
@@ -100,12 +100,12 @@
     },
     {
       "chapter": "Electronic transition",
-      "topic": "09: Molecular term symbol-1 ",
+      "topic": "09: Molecular term symbol-1",
       "youtube": "https://youtu.be/ByjmeqWwgH4"
     },
     {
       "chapter": "Electronic transition",
-      "topic": "10: Molecular term symbol-2 ",
+      "topic": "10: Molecular term symbol-2",
       "youtube": "https://youtu.be/xNTGUPpVsDM"
     },
     {
@@ -130,7 +130,7 @@
     },
     {
       "chapter": "Electronic transition",
-      "topic": "14: Vibration in electronic transition: Theory ",
+      "topic": "14: Vibration in electronic transition: Theory",
       "youtube": "https://youtu.be/S84Rk4xDCck"
     },
     {
@@ -205,12 +205,12 @@
     },
     {
       "chapter": "NMR",
-      "topic": "09: Spin-spin coupling-1: non-interacting spins ",
+      "topic": "09: Spin-spin coupling-1: non-interacting spins",
       "youtube": "https://youtu.be/FRPGh3yJ2Pc"
     },
     {
       "chapter": "NMR",
-      "topic": "10: Spin-spin coupling-2: transition energy of non-interacting spins ",
+      "topic": "10: Spin-spin coupling-2: transition energy of non-interacting spins",
       "youtube": "https://youtu.be/nsUA59z3Ld4"
     },
     {

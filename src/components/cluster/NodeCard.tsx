@@ -19,15 +19,15 @@ function getUsageColor(percent: number) {
 }
 
 function getUsageTextColor(percent: number) {
-  if (percent >= 80) return 'text-rose-600 dark:text-rose-400';
-  if (percent >= 50) return 'text-amber-600 dark:text-amber-400';
-  return 'text-emerald-600 dark:text-emerald-400';
+  if (percent >= 80) return 'text-rose-700 dark:text-rose-400';
+  if (percent >= 50) return 'text-amber-800 dark:text-amber-400';
+  return 'text-emerald-700 dark:text-emerald-400';
 }
 
 function getTempBadgeColor(temp: number) {
-  if (temp >= 80) return 'bg-rose-500/10 text-rose-600 dark:text-rose-400 ring-rose-500/30';
-  if (temp >= 70) return 'bg-amber-500/10 text-amber-600 dark:text-amber-400 ring-amber-500/30';
-  return 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 ring-emerald-500/30';
+  if (temp >= 80) return 'bg-rose-500/10 text-rose-700 dark:text-rose-400 ring-rose-500/30';
+  if (temp >= 70) return 'bg-amber-500/10 text-amber-800 dark:text-amber-400 ring-amber-500/30';
+  return 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 ring-emerald-500/30';
 }
 
 export function NodeCard({ node }: Props) {
@@ -42,16 +42,16 @@ export function NodeCard({ node }: Props) {
   // Status indicator
   let statusText = isTh ? 'พร้อมใช้ (ว่าง)' : 'Available / Idle';
   let statusDotClass = 'bg-emerald-500';
-  let statusBadgeClass = 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400';
+  let statusBadgeClass = 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-400';
 
   if (isOffline) {
     statusText = isTh ? 'ออฟไลน์' : 'Offline';
     statusDotClass = 'bg-rose-500';
-    statusBadgeClass = 'bg-rose-500/10 text-rose-600 dark:text-rose-400';
+    statusBadgeClass = 'bg-rose-500/10 text-rose-700 dark:text-rose-400';
   } else if (isBusy) {
     statusText = isTh ? 'กำลังประมวลผล' : 'In Use / Busy';
     statusDotClass = 'bg-amber-500';
-    statusBadgeClass = 'bg-amber-500/10 text-amber-600 dark:text-amber-400';
+    statusBadgeClass = 'bg-amber-500/10 text-amber-800 dark:text-amber-400';
   }
 
   return (
@@ -71,7 +71,7 @@ export function NodeCard({ node }: Props) {
             <span className="relative flex size-2.5">
               {!isOffline && (
                 <span
-                  className={`absolute inline-flex h-full w-full animate-ping rounded-full opacity-75 ${statusDotClass}`}
+                  className={`absolute inline-flex h-full w-full animate-ping motion-reduce:animate-none rounded-full opacity-75 ${statusDotClass}`}
                 />
               )}
               <span className={`relative inline-flex size-2.5 rounded-full ${statusDotClass}`} />
