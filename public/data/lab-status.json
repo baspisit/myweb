@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-26T07:00:05.825Z",
-  "fetchDurationMs": 3546,
+  "timestamp": "2026-12-26T08:00:05.315Z",
+  "fetchDurationMs": 3282,
   "totalNodes": 27,
   "onlineNodes": 27,
   "offlineNodes": 0,
   "totalGpus": 30,
-  "avgGpuUsagePercent": 10,
+  "avgGpuUsagePercent": 9,
   "avgCpuUsagePercent": 19,
-  "busyNodes": 6,
-  "idleNodes": 21,
+  "busyNodes": 7,
+  "idleNodes": 20,
   "nodes": [
     {
       "ip": "192.207.64.20",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:03.029Z",
+      "lastUpdated": "2026-12-26T08:00:02.780Z",
       "cpu": {
         "model": "Intel Core i7-5820K",
         "cores": 12,
@@ -22,14 +22,14 @@
       "gpus": [
         {
           "model": "GTX 1060 3GB",
-          "usagePercent": 14,
+          "usagePercent": 18,
           "memoryUsedMb": 204,
           "memoryTotalMb": 3072,
           "temperatureC": 73
         },
         {
           "model": "RTX 2060 SUPER",
-          "usagePercent": 35,
+          "usagePercent": 39,
           "memoryUsedMb": 309,
           "memoryTotalMb": 8192,
           "temperatureC": 75
@@ -37,15 +37,15 @@
       ],
       "ram": {
         "totalMb": 31982,
-        "usedMb": 1054,
+        "usedMb": 1058,
         "usagePercent": 3
       },
-      "uptime": "up 10 weeks, 1 day, 4 hours, 40 minutes"
+      "uptime": "up 10 weeks, 1 day, 5 hours, 40 minutes"
     },
     {
       "ip": "192.207.64.39",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.930Z",
+      "lastUpdated": "2026-12-26T08:00:02.662Z",
       "cpu": {
         "model": "AMD Ryzen 9 9950X 16-Core",
         "cores": 32,
@@ -57,24 +57,24 @@
           "usagePercent": 0,
           "memoryUsedMb": 15,
           "memoryTotalMb": 12227,
-          "temperatureC": 49
+          "temperatureC": 45
         }
       ],
       "ram": {
         "totalMb": 31155,
-        "usedMb": 1754,
+        "usedMb": 1748,
         "usagePercent": 6
       },
-      "uptime": "up 15 weeks, 1 day, 13 hours, 1 minute"
+      "uptime": "up 15 weeks, 1 day, 14 hours, 1 minute"
     },
     {
       "ip": "192.207.64.65",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.775Z",
+      "lastUpdated": "2026-12-26T08:00:02.526Z",
       "cpu": {
         "model": "Intel Core i9-9900K",
         "cores": 16,
-        "usagePercent": 0
+        "usagePercent": 1
       },
       "gpus": [
         {
@@ -87,19 +87,19 @@
       ],
       "ram": {
         "totalMb": 64241,
-        "usedMb": 322,
+        "usedMb": 324,
         "usagePercent": 1
       },
-      "uptime": "up 10 weeks, 1 day, 3 hours, 20 minutes"
+      "uptime": "up 10 weeks, 1 day, 4 hours, 20 minutes"
     },
     {
       "ip": "192.207.64.71",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.944Z",
+      "lastUpdated": "2026-12-26T08:00:02.730Z",
       "cpu": {
         "model": "Intel Core i7-14700",
         "cores": 28,
-        "usagePercent": 0
+        "usagePercent": 1
       },
       "gpus": [
         {
@@ -112,15 +112,15 @@
       ],
       "ram": {
         "totalMb": 31831,
-        "usedMb": 1938,
+        "usedMb": 1965,
         "usagePercent": 6
       },
-      "uptime": "up 5 weeks, 4 days, 3 hours, 7 minutes"
+      "uptime": "up 5 weeks, 4 days, 4 hours, 7 minutes"
     },
     {
       "ip": "192.207.64.72",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.984Z",
+      "lastUpdated": "2026-12-26T08:00:02.769Z",
       "cpu": {
         "model": "Intel Core i7-8700",
         "cores": 12,
@@ -132,7 +132,7 @@
           "usagePercent": 0,
           "memoryUsedMb": 20,
           "memoryTotalMb": 3072,
-          "temperatureC": 41
+          "temperatureC": 42
         },
         {
           "model": "GTX 1060 3GB",
@@ -144,15 +144,15 @@
       ],
       "ram": {
         "totalMb": 32008,
-        "usedMb": 684,
+        "usedMb": 676,
         "usagePercent": 2
       },
-      "uptime": "up 10 weeks, 1 day, 4 hours, 42 minutes"
+      "uptime": "up 10 weeks, 1 day, 5 hours, 42 minutes"
     },
     {
       "ip": "192.207.64.84",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.752Z",
+      "lastUpdated": "2026-12-26T08:00:02.510Z",
       "cpu": {
         "model": "Intel Core i7-8700K",
         "cores": 12,
@@ -164,20 +164,20 @@
           "usagePercent": 0,
           "memoryUsedMb": 79,
           "memoryTotalMb": 5941,
-          "temperatureC": 47
+          "temperatureC": 48
         }
       ],
       "ram": {
         "totalMb": 15968,
-        "usedMb": 642,
+        "usedMb": 643,
         "usagePercent": 4
       },
-      "uptime": "up 15 weeks, 3 hours, 59 minutes"
+      "uptime": "up 15 weeks, 4 hours, 59 minutes"
     },
     {
       "ip": "192.207.64.85",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.995Z",
+      "lastUpdated": "2026-12-26T08:00:02.724Z",
       "cpu": {
         "model": "Intel Core i7-6800K",
         "cores": 12,
@@ -194,15 +194,15 @@
       ],
       "ram": {
         "totalMb": 32065,
-        "usedMb": 301,
+        "usedMb": 302,
         "usagePercent": 1
       },
-      "uptime": "up 3 weeks, 16 hours, 21 minutes"
+      "uptime": "up 3 weeks, 17 hours, 21 minutes"
     },
     {
       "ip": "192.207.64.86",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:03.042Z",
+      "lastUpdated": "2026-12-26T08:00:02.779Z",
       "cpu": {
         "model": "Intel Core i7-5820K",
         "cores": 12,
@@ -226,32 +226,32 @@
       ],
       "ram": {
         "totalMb": 7837,
-        "usedMb": 429,
+        "usedMb": 428,
         "usagePercent": 5
       },
-      "uptime": "up 15 weeks"
+      "uptime": "up 15 weeks, 1 hour"
     },
     {
       "ip": "192.207.64.87",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.992Z",
+      "lastUpdated": "2026-12-26T08:00:02.764Z",
       "cpu": {
         "model": "AMD Ryzen 5 3500X 6-Core",
         "cores": 6,
-        "usagePercent": 5
+        "usagePercent": 22
       },
       "gpus": [],
       "ram": {
         "totalMb": 15900,
-        "usedMb": 1303,
+        "usedMb": 1327,
         "usagePercent": 8
       },
-      "uptime": "up 8 weeks, 23 hours, 16 minutes"
+      "uptime": "up 8 weeks, 1 day, 16 minutes"
     },
     {
       "ip": "192.207.64.88",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:03.005Z",
+      "lastUpdated": "2026-12-26T08:00:02.747Z",
       "cpu": {
         "model": "Intel Core Ultra 7 265K",
         "cores": 20,
@@ -263,7 +263,7 @@
           "usagePercent": 0,
           "memoryUsedMb": 98,
           "memoryTotalMb": 12227,
-          "temperatureC": 32
+          "temperatureC": 31
         }
       ],
       "ram": {
@@ -271,12 +271,12 @@
         "usedMb": 933,
         "usagePercent": 3
       },
-      "uptime": "up 15 weeks, 1 hour, 56 minutes"
+      "uptime": "up 15 weeks, 2 hours, 56 minutes"
     },
     {
       "ip": "192.207.64.89",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.955Z",
+      "lastUpdated": "2026-12-26T08:00:02.725Z",
       "cpu": {
         "model": "Intel Core Ultra 7 265K",
         "cores": 20,
@@ -293,15 +293,15 @@
       ],
       "ram": {
         "totalMb": 31434,
-        "usedMb": 944,
+        "usedMb": 963,
         "usagePercent": 3
       },
-      "uptime": "up 9 weeks, 5 days, 13 hours, 54 minutes"
+      "uptime": "up 9 weeks, 5 days, 14 hours, 54 minutes"
     },
     {
       "ip": "192.207.64.90",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:05.825Z",
+      "lastUpdated": "2026-12-26T08:00:05.315Z",
       "cpu": {
         "model": "Intel Core i7         870",
         "cores": 8,
@@ -310,14 +310,14 @@
       "gpus": [
         {
           "model": "GTX 1060 3GB",
-          "usagePercent": 5,
+          "usagePercent": 7,
           "memoryUsedMb": 168,
           "memoryTotalMb": 3072,
           "temperatureC": 55
         },
         {
           "model": "GTX 1060 3GB",
-          "usagePercent": 10,
+          "usagePercent": 8,
           "memoryUsedMb": 129,
           "memoryTotalMb": 3072,
           "temperatureC": 51
@@ -325,15 +325,15 @@
       ],
       "ram": {
         "totalMb": 7934,
-        "usedMb": 1452,
+        "usedMb": 1423,
         "usagePercent": 18
       },
-      "uptime": "up 10 weeks, 1 day, 4 hours, 45 minutes"
+      "uptime": "up 10 weeks, 1 day, 5 hours, 45 minutes"
     },
     {
       "ip": "192.207.64.91",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.966Z",
+      "lastUpdated": "2026-12-26T08:00:02.724Z",
       "cpu": {
         "model": "Intel Core i7-13700KF",
         "cores": 24,
@@ -342,23 +342,23 @@
       "gpus": [
         {
           "model": "RTX 3070 Ti",
-          "usagePercent": 83,
+          "usagePercent": 66,
           "memoryUsedMb": 395,
           "memoryTotalMb": 8192,
-          "temperatureC": 81
+          "temperatureC": 80
         }
       ],
       "ram": {
         "totalMb": 31926,
-        "usedMb": 938,
+        "usedMb": 940,
         "usagePercent": 3
       },
-      "uptime": "up 10 weeks, 1 day, 4 hours, 38 minutes"
+      "uptime": "up 10 weeks, 1 day, 5 hours, 38 minutes"
     },
     {
       "ip": "192.207.64.92",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:03.038Z",
+      "lastUpdated": "2026-12-26T08:00:02.850Z",
       "cpu": {
         "model": "Intel Core i7-13700KF",
         "cores": 24,
@@ -367,27 +367,27 @@
       "gpus": [
         {
           "model": "RTX 3070 Ti",
-          "usagePercent": 69,
+          "usagePercent": 44,
           "memoryUsedMb": 395,
           "memoryTotalMb": 8192,
-          "temperatureC": 80
+          "temperatureC": 78
         }
       ],
       "ram": {
         "totalMb": 64122,
-        "usedMb": 1077,
+        "usedMb": 1091,
         "usagePercent": 2
       },
-      "uptime": "up 10 weeks, 1 day, 4 hours, 30 minutes"
+      "uptime": "up 10 weeks, 1 day, 5 hours, 30 minutes"
     },
     {
       "ip": "192.207.64.93",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.853Z",
+      "lastUpdated": "2026-12-26T08:00:02.653Z",
       "cpu": {
         "model": "Intel Core i7-13700",
         "cores": 24,
-        "usagePercent": 95
+        "usagePercent": 99
       },
       "gpus": [
         {
@@ -395,20 +395,20 @@
           "usagePercent": 0,
           "memoryUsedMb": 498,
           "memoryTotalMb": 12282,
-          "temperatureC": 44
+          "temperatureC": 45
         }
       ],
       "ram": {
         "totalMb": 31857,
-        "usedMb": 1530,
+        "usedMb": 1539,
         "usagePercent": 5
       },
-      "uptime": "up 15 weeks, 1 day, 13 hours, 5 minutes"
+      "uptime": "up 15 weeks, 1 day, 14 hours, 5 minutes"
     },
     {
       "ip": "192.207.64.94",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.972Z",
+      "lastUpdated": "2026-12-26T08:00:02.730Z",
       "cpu": {
         "model": "Intel Core i7-13700",
         "cores": 24,
@@ -420,20 +420,20 @@
           "usagePercent": 0,
           "memoryUsedMb": 18,
           "memoryTotalMb": 12282,
-          "temperatureC": 54
+          "temperatureC": 50
         }
       ],
       "ram": {
         "totalMb": 31870,
-        "usedMb": 699,
+        "usedMb": 704,
         "usagePercent": 2
       },
-      "uptime": "up 10 weeks, 1 day, 4 hours, 37 minutes"
+      "uptime": "up 10 weeks, 1 day, 5 hours, 37 minutes"
     },
     {
       "ip": "192.207.64.95",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.995Z",
+      "lastUpdated": "2026-12-26T08:00:02.789Z",
       "cpu": {
         "model": "Intel Core i7-13700",
         "cores": 24,
@@ -450,15 +450,15 @@
       ],
       "ram": {
         "totalMb": 31857,
-        "usedMb": 765,
+        "usedMb": 762,
         "usagePercent": 2
       },
-      "uptime": "up 10 weeks, 1 day, 4 hours, 36 minutes"
+      "uptime": "up 10 weeks, 1 day, 5 hours, 36 minutes"
     },
     {
       "ip": "192.207.64.96",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:03.002Z",
+      "lastUpdated": "2026-12-26T08:00:02.770Z",
       "cpu": {
         "model": "Intel Core i7-14700",
         "cores": 28,
@@ -470,20 +470,20 @@
           "usagePercent": 0,
           "memoryUsedMb": 54,
           "memoryTotalMb": 12282,
-          "temperatureC": 39
+          "temperatureC": 38
         }
       ],
       "ram": {
         "totalMb": 64050,
-        "usedMb": 792,
+        "usedMb": 791,
         "usagePercent": 1
       },
-      "uptime": "up 15 weeks, 1 hour, 50 minutes"
+      "uptime": "up 15 weeks, 2 hours, 50 minutes"
     },
     {
       "ip": "192.207.64.97",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.962Z",
+      "lastUpdated": "2026-12-26T08:00:02.737Z",
       "cpu": {
         "model": "Intel Core i7-9700F",
         "cores": 8,
@@ -500,40 +500,40 @@
       ],
       "ram": {
         "totalMb": 32043,
-        "usedMb": 548,
+        "usedMb": 533,
         "usagePercent": 2
       },
-      "uptime": "up 15 weeks, 1 hour, 48 minutes"
+      "uptime": "up 15 weeks, 2 hours, 48 minutes"
     },
     {
       "ip": "192.207.64.98",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:03.243Z",
+      "lastUpdated": "2026-12-26T08:00:03.030Z",
       "cpu": {
         "model": "Intel Xeon E5-2660 v4",
         "cores": 56,
-        "usagePercent": 5
+        "usagePercent": 4
       },
       "gpus": [
         {
           "model": "RTX 5060",
-          "usagePercent": 98,
-          "memoryUsedMb": 2096,
+          "usagePercent": 99,
+          "memoryUsedMb": 2090,
           "memoryTotalMb": 8151,
-          "temperatureC": 79
+          "temperatureC": 78
         }
       ],
       "ram": {
         "totalMb": 80290,
-        "usedMb": 11932,
+        "usedMb": 11939,
         "usagePercent": 15
       },
-      "uptime": "up 15 weeks, 1 hour, 15 minutes"
+      "uptime": "up 15 weeks, 2 hours, 15 minutes"
     },
     {
       "ip": "192.207.64.99",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.831Z",
+      "lastUpdated": "2026-12-26T08:00:02.602Z",
       "cpu": {
         "model": "AMD Ryzen 7 9800X3D 8-Core",
         "cores": 16,
@@ -550,15 +550,15 @@
       ],
       "ram": {
         "totalMb": 30701,
-        "usedMb": 3780,
+        "usedMb": 3794,
         "usagePercent": 12
       },
-      "uptime": "up 2 weeks, 20 hours, 25 minutes"
+      "uptime": "up 2 weeks, 21 hours, 25 minutes"
     },
     {
       "ip": "192.207.64.100",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:03.089Z",
+      "lastUpdated": "2026-12-26T08:00:02.860Z",
       "cpu": {
         "model": "Intel Core i9-14900",
         "cores": 32,
@@ -575,15 +575,15 @@
       ],
       "ram": {
         "totalMb": 31807,
-        "usedMb": 1893,
+        "usedMb": 1887,
         "usagePercent": 6
       },
-      "uptime": "up 15 weeks, 2 hours, 22 minutes"
+      "uptime": "up 15 weeks, 3 hours, 22 minutes"
     },
     {
       "ip": "192.207.64.138",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.966Z",
+      "lastUpdated": "2026-12-26T08:00:02.727Z",
       "cpu": {
         "model": "AMD Ryzen 7 9700X 8-Core",
         "cores": 16,
@@ -600,15 +600,15 @@
       ],
       "ram": {
         "totalMb": 31162,
-        "usedMb": 1677,
+        "usedMb": 1657,
         "usagePercent": 5
       },
-      "uptime": "up 10 weeks, 1 day, 4 hours, 40 minutes"
+      "uptime": "up 10 weeks, 1 day, 5 hours, 40 minutes"
     },
     {
       "ip": "192.207.64.142",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.867Z",
+      "lastUpdated": "2026-12-26T08:00:02.619Z",
       "cpu": {
         "model": "Intel Core i7-4790K",
         "cores": 8,
@@ -625,15 +625,15 @@
       ],
       "ram": {
         "totalMb": 23952,
-        "usedMb": 561,
+        "usedMb": 568,
         "usagePercent": 2
       },
-      "uptime": "up 8 weeks, 1 day, 33 minutes"
+      "uptime": "up 8 weeks, 1 day, 1 hour, 33 minutes"
     },
     {
       "ip": "192.207.64.144",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:03.038Z",
+      "lastUpdated": "2026-12-26T08:00:02.818Z",
       "cpu": {
         "model": "Intel Core i7-14700",
         "cores": 28,
@@ -650,15 +650,15 @@
       ],
       "ram": {
         "totalMb": 31831,
-        "usedMb": 650,
+        "usedMb": 652,
         "usagePercent": 2
       },
-      "uptime": "up 10 weeks, 1 day, 4 hours, 44 minutes"
+      "uptime": "up 10 weeks, 1 day, 5 hours, 44 minutes"
     },
     {
       "ip": "192.207.64.147",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.906Z",
+      "lastUpdated": "2026-12-26T08:00:02.673Z",
       "cpu": {
         "model": "Intel Core i7-4790",
         "cores": 8,
@@ -675,15 +675,15 @@
       ],
       "ram": {
         "totalMb": 15931,
-        "usedMb": 932,
+        "usedMb": 933,
         "usagePercent": 6
       },
-      "uptime": "up 15 weeks, 1 hour, 10 minutes"
+      "uptime": "up 15 weeks, 2 hours, 10 minutes"
     },
     {
       "ip": "192.207.64.149",
       "status": "online",
-      "lastUpdated": "2026-12-26T07:00:02.982Z",
+      "lastUpdated": "2026-12-26T08:00:02.762Z",
       "cpu": {
         "model": "Intel Core i7-4790",
         "cores": 8,
@@ -700,10 +700,10 @@
       ],
       "ram": {
         "totalMb": 15930,
-        "usedMb": 434,
+        "usedMb": 444,
         "usagePercent": 3
       },
-      "uptime": "up 15 weeks, 2 hours, 22 minutes"
+      "uptime": "up 15 weeks, 3 hours, 22 minutes"
     }
   ]
 }
